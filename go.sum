@@ -1,0 +1,4 @@
+github.com/kradalby/gigahost-go/client v0.0.0-20261014144355-025b38b667ed h1:Jc+HE4/e+TK1H40RzQSa6ZR7Yu2Mx2brH+O4/uWsCgo=
+github.com/kradalby/gigahost-go/client v0.0.0-20261014144355-025b38b667ed/go.mod h1:sZmT6pTI0BarSbOc1CvUxwpxLl5SSIXhitioezuVmD0=
+github.com/libdns/libdns v1.1.1 h1:wPrHrXILoSHKWJKGd0EiAVmiJbFShguILTg9leS/P/U=
+github.com/libdns/libdns v1.1.1/go.mod h1:4Bj9+5CQiNMVGf87wjX4CY3HQJypUHRuLvlsfsZqLWQ=
